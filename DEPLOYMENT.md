@@ -1,0 +1,15 @@
+# AfterSignal deployment (2026-12-10)
+- Deployer: 0xf254f79B63EcaAD9B0A4a3A0dD841D239c16b209
+- Funding: pk910 PoW faucet 0.063 SepETH (tx 0x6ec247b0a1a7e8b40ebedfe9ac9fffc9f7fa56c7f7fa8f7ccb5e5c3df8bbce4e)
+- Reactive faucet: 0.02 SepETH -> 2.1 lREACT (tx 0x1071339b38df27f5a0d15d41efbf7b4715bfabac79f3386b50bfdde320c1ca5e)
+- Bridge to Base Sepolia: 0.04 ETH (tx 0xf3c38c2df9047b315cdc8e9e47c010ec5f4b5ec409b456659bcaf163ad7311a7)
+- InheritanceReactive (Lasna 5318007): 0x364D2d46B0B9C7b1e02c70A91dCf944344028C74
+- InheritanceVault (Base Sepolia 84532): pending bridge arrival
+- InheritanceVault (Base Sepolia 84532): 0x364D2d46B0B9C7b1e02c70A91dCf944344028C74 (same address as RSC: deployer's first contract on both chains)
+- MockStock mSTOCK (Base Sepolia): 0xe64ffd375DAc9BeE66dFC5b6da47F425dADBa6F3
+- Demo beneficiary: 0x19C9bE047bB935C5a5FD3fAE962e476a1c3F2988
+- Demo deposits: 10 mSTOCK (tx 0x270d2397ae061d27e91e16109860ed2d47ef5c3eb0561731081a5279931a628f), 0.005 ETH (tx 0x3789a15c28d55bb29e8f8b26dbd1bfadfc919827afd63edf25e2c8bffc24eddb)
+- Vault linked to RSC on Lasna; inactivity period 300s for demo
+- GitHub: https://github.com/bromuro94/aftersignal
+- X: @IvanGhisle84404
+- AUTOMATIC RELEASE CONFIRMED 2026-12-10 11:27 CET: after 300s inactivity, Cron100 tick on Lasna triggered RSC callback; vault released 0.005 ETH + 10 mSTOCK to beneficiary with no human transaction. Release tx (Base Sepolia): 0x62499578e6a084ebb10efa351c7324b6cb8a0ce4a3f079e0f7e809e0104ab91b
